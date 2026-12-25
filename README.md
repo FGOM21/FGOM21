@@ -8,7 +8,6 @@
 <br />
 
 <!-- Clean Hero Title & Dynamic Typing SVG -->
-<h1>Mohammed Yousef &nbsp;|&nbsp; FGOM21</h1>
 
 <p align="center">
   <a href="https://github.com/FGOM21">
